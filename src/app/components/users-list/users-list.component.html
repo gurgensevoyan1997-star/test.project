@@ -1,0 +1,26 @@
+
+
+<div class="parent">
+    <h1>OGTATERERI CUCAK</h1>
+    <div class="table">
+     <table border="1" cellPadding="6" cellSpacing="0">
+        <thead>
+            <tr>
+                <th>LAST NAME</th>
+                <th>FIRST NAME</th>
+                <th>AVELI MANRAMSN ...</th>
+            </tr>
+        </thead>
+
+         <tbody>
+            @for(user of users; track user.id){
+              <tr>
+                <td>{{user.lastName}}</td>
+                <td>{{user.firstName}}</td>
+                <td><button (click)="detalis(user)">DITEL MANRAMSN</button></td>
+              </tr>
+            }
+         </tbody>
+      </table>
+    </div>
+</div>

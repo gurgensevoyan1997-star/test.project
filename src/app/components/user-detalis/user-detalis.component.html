@@ -1,0 +1,26 @@
+
+
+   
+<div>
+
+   <h1>AVELI MANRAMASN TEXEKUTYUN OGTATIROJ MASIN</h1>
+
+   <ul>
+      @for(user of userDetalis; track user.id; ) {
+         <li>{{user.firstName}}</li>
+         <li>{{user.lastName}}</li>
+         <li>{{user.email}}</li>
+         <li>{{user.age}}</li>
+         <li>{{user.address.city}}</li>
+         <li>{{user.address.address}}</li>
+      }
+   </ul>
+
+
+   <button (click)="back()">VERADARNAL CUCAKI EJ</button>
+   
+</div>
+
+
+
+
