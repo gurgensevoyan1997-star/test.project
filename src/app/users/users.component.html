@@ -1,0 +1,36 @@
+<div class="users">
+    <div class="form" [formGroup]="userForm">
+           <input placeholder="First Name" type="text" formControlName="firstName" >
+           <input placeholder="Last Name" type="text" formControlName="lastName" >
+           <input placeholder="Email" type="text" formControlName="email">
+           <input placeholder="Age" type="number" min="1" formControlName="age">
+           <input placeholder="Gender" type="text" formControlName="gender">
+           <button (click)="saveUser()">Save Me</button> 
+    </div>
+    <button (click)="playGame()">Play Game</button>
+
+    <div class="table">
+         <table border="1" cellpadding="6" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Email</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let user of users">
+                        <td>{{ user.id }}</td>
+                        <td>{{ user.firstName }}</td>
+                        <td>{{ user.lastName }}</td>
+                        <td>{{ user.email }}</td>
+                        <td>{{ user.age }}</td>
+                        <td>{{ user.gender }}</td>
+                    </tr>
+                </tbody>
+         </table>
+    </div>
+</div>

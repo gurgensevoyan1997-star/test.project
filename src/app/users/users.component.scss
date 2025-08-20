@@ -1,0 +1,14 @@
+.users {
+
+    .form {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    
+    .table {
+        overflow-y: auto;
+        max-height: 300px;
+        margin-top: 20px;
+    }
+}
