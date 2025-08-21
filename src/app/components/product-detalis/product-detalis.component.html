@@ -1,0 +1,17 @@
+
+@if(product){
+<div id="product">
+         <h1>{{product.title}}</h1>
+      <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+        @for(image of product.images; track image){
+            <div class="swiper-slide">
+                <img [src]="image">
+            </div>
+        }
+    </div>
+     
+    <div class="swiper-pagination"></div>
+  </div>
+</div>
+}

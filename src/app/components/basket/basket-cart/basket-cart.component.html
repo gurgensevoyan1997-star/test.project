@@ -1,0 +1,32 @@
+<p>basket-cart works!</p>
+
+<div class="bascedProduct">
+    <div>
+        @for(item of bascedProducts; track item.product.id){
+      <div class="bascedProductCart">
+         <img [src]="item.product.thumbnail">
+         <h4>{{item.product.title}}</h4>
+         <div class="plus-minus">
+            <button (click)="plusMinus(item.product,'minus')">-</button>
+            <span>{{item.count}}</span>
+            <button (click)="plusMinus(item.product,'plus')">+</button>       
+         </div>
+         <button (click)="dilitProduct(item)">DILIT</button>
+
+         <span class="old ">Old - {{item.realPrice}}</span>
+         <span class="new">New - {{item.totalPrice}}</span>
+        </div>  
+     }  
+   </div> 
+
+ <div class="total">
+    <div>
+        {{totalPrices.count}} штук - {{totalPrices.realTotalPrice}}
+    </div>
+     <div>
+        Моя скидка -  {{totalPrices.discount}} $
+     </div>
+     Итого {{totalPrices.discountedTotal}} $
+ </div>
+  
+</div>

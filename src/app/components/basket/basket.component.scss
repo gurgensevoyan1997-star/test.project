@@ -1,0 +1,31 @@
+
+
+.basket{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    height: 70vh;
+    margin: 60px auto;
+    background-color: rgb(211, 202, 202);
+    border-radius: 15px;
+    .childBasket{
+        display: flex;
+        flex-direction: column;
+        height: 200px;
+        width: max-content;
+        padding: 10px;
+       justify-content: center;
+       align-items: center;
+       
+       button{
+        color: white;
+        background-color: rgba(167, 58, 253, .9);
+        border-color: transparent;
+        font-size: bold;
+        padding: 20px;
+        border-radius: 20px;
+        font-weight: 900;
+       }
+    }
+}
+

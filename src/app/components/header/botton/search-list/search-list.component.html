@@ -1,0 +1,7 @@
+@if(products.length){
+    <div class="list">
+        @for(product of products; track product.id){
+            <div>{{product.title}}</div>
+        }
+    </div>
+}

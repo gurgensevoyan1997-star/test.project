@@ -1,0 +1,51 @@
+
+.bascedProduct{
+     display: flex;
+     gap: 30px;
+     height: 75vh;
+     margin-top: 20px;
+     overflow-y: auto;
+     background-color: rgb(180, 192, 192);
+     border-radius: 10px;
+     
+    .bascedProductCart{
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        margin-top: 20px;
+        width: 800px;
+        padding: 10px;
+        background-color: white;
+        border-radius: 15px;
+        img{
+            width: 110px;
+            height: 100%;
+            border-radius: 10px;
+        }
+      .plus-minus{
+          span{
+            margin: 0 10px;
+          }
+      }
+}
+
+.old{
+  font-weight: 600;
+  color: black;
+}
+.new{
+  font-weight: 600;
+  color: red;
+}
+
+.total{
+  margin-top: 20px;
+  width: 150px;
+  height: 110px;
+  padding: 10px;
+  background-color: white;
+  border-radius: 15px;
+}
+ 
+
+}

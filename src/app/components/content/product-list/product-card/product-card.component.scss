@@ -1,0 +1,44 @@
+
+
+.productCart{
+      cursor: pointer;
+      width: 186px;
+      height: 400px;
+      border-radius: 10px;
+      background: #e7d7d7;
+      position: relative;
+      img{
+        width: 100%;
+      }
+      .productText{
+        padding: 10px;
+        .oldPrice{
+        margin-bottom: 5px;
+        color: red;
+        span{
+            text-decoration: line-through;
+        }
+      }
+       .newPrice{
+        margin: 0px;
+        color: green;
+        }
+      }
+      button{
+        width: 100%;
+        padding: 10px;
+        text-align: center;
+        color: white;
+        background-color: #a73afd;
+        border-radius: 10px;
+        position: absolute;
+        bottom: 0;
+        border: none;
+        font-size: 16px;
+        line-height: 20px;
+        img{
+          width: 15px;
+          margin-right: 5px;
+        }
+      }
+    }

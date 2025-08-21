@@ -1,0 +1,29 @@
+
+
+.sidebar{
+    overflow-y: auto;
+    border: 1px solid black;
+    position: fixed;
+    width: 250px;
+    background-color:#fff;
+    padding: 10px;
+    margin-top: 27px;
+    height: 500px;
+    z-index: 2;
+       .categori{
+        overflow-y: auto;
+          display: flex;
+          color: #242424;
+          border-radius: 5px;
+          padding: 5px;
+          gap: 8px;
+          align-items: center;
+          margin-top: 5px;
+          font-family: Hauss, Segoe UI, -apple-system, Roboto, Helvetica Neue, Noto Sans, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+          font-size: 16px;
+          font-weight: 500;
+        }
+    .categori:hover{
+        background-color:#c9b5a9 ;
+    }
+}

@@ -1,0 +1,11 @@
+
+<div id="main" (scroll)="scrollEvent($event)">
+  <app-header (sidebarChenge)="sidebarToggle($event)"></app-header>
+  @if(isOpend){
+    <app-sierbar></app-sierbar>
+  }
+  <router-outlet></router-outlet>
+  <app-footer></app-footer>
+ 
+</div>
+

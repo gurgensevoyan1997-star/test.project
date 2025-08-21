@@ -1,0 +1,14 @@
+
+
+
+<div class="productCart" [routerLink]="'product/'+ product.id">
+            <img [src]="product.thumbnail">
+            <div class="productText">
+                <h4>{{product.title}}</h4>
+                <p class="oldPrice">Գին <span>{{product.price}}$</span></p>
+                <p class="newPrice">Զեղչված գին <span>{{product.price | discaunt : product.discountPercentage}}$</span></p>
+                <span>⭐{{product.rating}}</span>
+            </div>
+            <button [disabled]="!allowClick" 
+             (click)="add($event)"><img src="images/shopping.png">Карзина</button>
+        </div>

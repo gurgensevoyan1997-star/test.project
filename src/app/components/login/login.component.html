@@ -1,0 +1,53 @@
+
+
+<div class="login">
+
+   <div class="form" [class.show_errors]="error" [formGroup]="formData">
+        <div class="form_item">
+            <div>Available payment metods</div>
+            <input type="text" formControlName="card" >
+        </div>
+
+        <div class="inputFlex">
+            <div class="form_item">
+                <div>Expiration month</div>
+                <select formControlName="month">
+                    <option>January</option>
+                    <option>February</option>
+                    <option>March</option>
+                    <option>April</option>
+                </select>
+            </div>
+
+            <div class="form_item" >
+                <div >Expiration Year</div>
+                <input type="number" formControlName="year">
+            </div>
+        </div>
+
+          <div class="form_item">
+            <div>Name as it appers on your card</div>
+            <input type="text" formControlName="fullname">
+        </div>
+
+
+
+
+        <!-- <div class="form_item">
+            <div>Email</div>
+            <input type="text" placeholder="email">
+        </div>
+
+        <div class="form_item" >
+            <div>Passvord</div>
+            <input type="text" placeholder="Nmae">
+        </div>
+
+        <div class="form_item">
+            <div>Name</div>
+            <input type="text" placeholder="Nmae">
+        </div> -->
+    
+    </div>
+    <button (click)="save()">Save</button>
+</div>

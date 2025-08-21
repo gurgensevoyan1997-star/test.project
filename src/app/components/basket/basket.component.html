@@ -1,0 +1,15 @@
+
+<div class="basced max ">
+    @if(!bascedProducts.length){
+        <div class="max basket">
+            <div class="childBasket">
+                <h3>В корзине пока пусто</h3>
+                <button [routerLink]="''">Перейти на главную</button>
+            </div>
+        </div>
+    } @else{
+        <app-basket-cart></app-basket-cart>
+    }
+    
+</div>
+

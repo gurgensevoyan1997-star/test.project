@@ -1,0 +1,30 @@
+<div id="hedenBotton" class="flex-specbitvin">
+    <div class="flex-center">
+        <img src="https://static-basket-01.wbbasket.ru/vol2/site/i/v3/header/logoWb.svg" [routerLink]="''">
+        <div class="hedenBottonLeftimg">
+            <img [src] = " isOpend ? 'images/close.png' : 'images/menu.png'"  class="imgleft" (click)="toggle()">
+        </div>
+            
+    </div>
+   <div class="paren-tSrch">
+      <app-search (productListEmit)="newProducts($event)"></app-search>
+      <app-search-list [products]="products"></app-search-list>
+   </div>
+    <div class="flex-specbitvin gap">
+        <div class="form" [routerLink]="'adres'">
+            <img class="img" src="images/icons8-gps-32.png">
+            <span>Адрес</span>
+        </div> 
+        <div class="form"  [routerLink]="'login'" >
+            <img class="img" src="images/person.png">
+            <span>Войти</span>
+        </div>
+        <div class="form bascet"  [routerLink]="'basket'">
+            <img class="img" src="images/shopping.png" >
+            <span>Корзина</span>
+            <span class="span">{{caunt}}</span>
+        </div>
+    </div>
+</div>
+
+
